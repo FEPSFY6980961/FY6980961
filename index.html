@@ -242,11 +242,11 @@ Spin in Quantum Biology | Ron Naaman & David Waldeck | Inference
     // Calculate word count for each section and accumulate the total
     const IntroductionCount = displayWordCount("Introduction_InText");
     const  SternGerlachexperimentCount = displayWordCount("SternGerlachexperiment_InText");
-     const  ImplicationsofelectronspinandPaulisexclusionprincipleCount =displayWordCount("Implications of electron spin and Pauli's exclusion principle_InText");
-     const UsesinresearchCount = displayWordCount("Uses in research_InText");
+     const  ImplicationsofelectronspinandPaulisexclusionprincipleCount =displayWordCount("ImplicationsofelectronspinandPauli'sexclusionprinciple_InText");
+     const UsesinresearchCount = displayWordCount("Usesinresearch_InText");
      const ConclusionCount = displayWordCount("Conclusion_InText");
     // Calculate the sum of all selected sections
-    const totalWordCount = IntroductionCount + SternGerlachexperimentCount +ImplicationsofelectronspinandPaulisexclusionprincipleCount + UsesinresearchCount +ConclusionCount; 
+    const totalWordCount = IntroductionCount + SternGerlachexperimentCount + ImplicationsofelectronspinandPaulisexclusionprincipleCount + UsesinresearchCount +ConclusionCount; 
     // Display the total word count
     document.getElementById("totalWordCount").innerText = `Total word count: ${totalWordCount}`;
   }
